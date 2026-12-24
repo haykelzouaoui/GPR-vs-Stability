@@ -1,0 +1,9 @@
+specification,dep_var,gpr_coef,se,p,n,countries,r2
+Full sample + controls,fragility_z,-0.1128,0.0882,0.2013,2630,42,0.917
+Excluding COVID (2020Q1-2021Q4),fragility_z,-0.0946,0.0884,0.2848,2406,42,0.92
+Advanced economies only,fragility_z,-0.1369,0.1481,0.3554,1240,20,0.896
+Emerging markets only,fragility_z,0.0401,0.1005,0.6902,1390,22,0.95
+No controls,fragility_z,-0.0308,0.0945,0.7443,2834,43,0.907
+Dep var: NPL ratio,npl_ratio,-0.0655,0.0936,0.484,1958,38,0.801
+Dep var: ROA after tax,roa_after_tax,-0.0122,0.0218,0.5773,2600,42,0.659
+Winsorized dep var (1/99),fragility_z,-0.1168,0.0877,0.1829,2630,42,0.919

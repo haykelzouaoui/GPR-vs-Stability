@@ -1,0 +1,3 @@
+dep_var,n,countries,gamma_star,gamma_ci_low,gamma_ci_high,lr_stat,bootstrap_p,ssr_linear,ssr_threshold,beta_below,se_below,p_below,beta_above,se_above,p_above,p_regime_equal
+fragility_z,2630,42,-0.551,-0.778,0.367,5.807,0.035,11908.63,11881.23,-0.3783,0.2773,0.1725,-0.0306,0.0799,0.702,0.2378
+npl_ratio,1958,38,-0.53,-0.802,0.451,4.386,0.03,21930.63,21878.76,-0.5249,0.4708,0.2648,0.0308,0.1286,0.8108,0.2998
