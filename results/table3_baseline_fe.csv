@@ -1,0 +1,5 @@
+model,dep_var,gpr_coef,se,p,n,countries,r2
+fragility_z ~ GPR (FE only),fragility_z,-0.0308,0.0945,0.7443,2834,43,0.907
+fragility_z ~ GPR + controls,fragility_z,-0.1128,0.0882,0.2013,2630,42,0.917
+npl_ratio ~ GPR + controls,npl_ratio,-0.0655,0.0936,0.484,1958,38,0.801
+roa_after_tax ~ GPR + controls,roa_after_tax,-0.0122,0.0218,0.5773,2600,42,0.659

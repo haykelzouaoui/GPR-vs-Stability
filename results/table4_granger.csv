@@ -1,0 +1,9 @@
+system,direction,wald,p_value,n,countries
+Bank fragility <-> GPR,gpr_z -> fragility_z,3.166,0.2054,2637,43
+Bank fragility <-> GPR,fragility_z -> gpr_z,1.565,0.4573,2680,43
+NPL ratio <-> GPR,gpr_z -> npl_ratio,0.912,0.6338,2404,40
+NPL ratio <-> GPR,npl_ratio -> gpr_z,4.136,0.1264,2407,40
+Bank fragility <-> lending rate (sovereign funding proxy),lending_rate -> fragility_z,1.046,0.5926,1675,32
+Bank fragility <-> lending rate (sovereign funding proxy),fragility_z -> lending_rate,0.748,0.688,1688,32
+GPR <-> lending rate (sovereign funding proxy),lending_rate -> gpr_z,45.039,0.0,1917,32
+GPR <-> lending rate (sovereign funding proxy),gpr_z -> lending_rate,5.639,0.0596,1902,32
